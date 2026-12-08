@@ -1,0 +1,9 @@
+﻿Buoc,Ly_do,So_dong_truoc,So_dong_sau,So_dong_loai_bo,Ty_le_loai_bo_pct
+0. Dữ liệu gốc ban đầu,Ghi nhận số lượng bản ghi trước khi tiền xử lý,541909,541909,0,0.0
+1. Chuẩn hóa kiểu dữ liệu,"Chuyển đổi InvoiceDate sang datetime, Quantity/UnitPrice sang số, chuẩn hóa chuỗi ký tự",541909,541909,0,0.0
+2. Loại bỏ bản ghi trùng lặp,Tránh nhân bản dòng giao dịch làm sai lệch thống kê số lượng và doanh thu,541909,536641,5268,0.9721
+3. Loại bỏ thiếu giá trị ở trường cốt lõi,"Không thể xác định hóa đơn, sản phẩm, số lượng, đơn giá hoặc thời gian hợp lệ",536641,535187,1454,0.2709
+4. Loại bỏ hóa đơn bị hủy (InvoiceNo bắt đầu bằng 'C'),Hóa đơn hủy không phản ánh hành vi mua hàng thành công,535187,525936,9251,1.7286
+5. Loại bỏ Quantity <= 0,"Số lượng âm hoặc bằng 0 thường là hàng trả lại, kiểm kê hoặc lỗi nhập liệu",525936,525462,474,0.0901
+6. Loại bỏ UnitPrice <= 0,"Đơn giá âm hoặc bằng 0 là điều chỉnh nợ xấu, hàng tặng nội bộ hoặc lỗi giá",525462,524878,584,0.1111
+7. Loại bỏ mã phí/dịch vụ không phải sản phẩm,"Loại các mã như POST, DOT, M, BANK CHARGES để tránh làm nhiễu luật kết hợp",524878,522528,2350,0.4477

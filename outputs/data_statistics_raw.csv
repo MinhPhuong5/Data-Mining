@@ -1,0 +1,15 @@
+﻿Chi_so,Gia_tri
+Số dòng dữ liệu,541909
+Số thuộc tính (cột),8
+Số dòng trùng lặp hoàn toàn,5268
+Tỷ lệ dòng trùng lặp (%),0.9721
+Số hóa đơn duy nhất (InvoiceNo),25900
+Số hóa đơn bị hủy (bắt đầu bằng 'C'),3836
+Số mã sản phẩm duy nhất (StockCode),4070
+Số mô tả sản phẩm duy nhất (Description),4211
+Số khách hàng duy nhất (CustomerID),4372
+Số quốc gia (Country),38
+Số bản ghi có Quantity <= 0,10624
+Số bản ghi có UnitPrice <= 0,2517
+Thời điểm giao dịch sớm nhất,2010-12-01 08:26:00
+Thời điểm giao dịch muộn nhất,2011-12-09 12:50:00
